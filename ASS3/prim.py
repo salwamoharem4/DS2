@@ -1,7 +1,7 @@
 import heapq
 def prim(graph,s):#we pass graph and starting vertex
-    mst,total=[],0
-    visited={s}
+    mst,total=[],0  #list hanhot feeha el edges ely ekhtarnaha
+    visited={s} #set hanhot feeha el vertices ely already visited,bahot el bedaya keda keda fi el visited
     heap=[(w,s,v) for v,w in graph.neighbors(s)] #weight,from ,to 
     heapq.heapify(heap) #store array as min heap
     while heap and len(visited)<len(graph):
